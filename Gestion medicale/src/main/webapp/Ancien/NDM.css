@@ -1,0 +1,249 @@
+
+@charset "UTF-8";
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #eaf2ff;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+}
+.small1{
+	width: 120px;
+}
+/* TITRE */
+h2 {
+    color: #1b3c73;
+    margin-bottom: 30px;
+}
+
+h5 {
+    color: #3151A9;
+    margin-bottom: 30px;
+}
+
+
+/* CARTE PRINCIPALE */
+.form-card {
+    background: #fff;
+    border: 2px solid #5b7bd5;
+    border-radius: 12px;
+    padding: 24px 28px;
+
+    width: 900px;      /* largeur fixe */
+    margin: auto;       /* centre la fiche */
+
+    animation: fadeIn 0.2s ease;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* HEADER */
+.fiche-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.badge {
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    background: #dce8ff;
+    color: #1b3c73;
+}
+
+.badge-ant {
+    background: #d6f0e0;
+    color: #1a5c35;
+}
+
+.step {
+    font-size: 12px;
+    color: #5b7bd5;
+    font-weight: 600;
+}
+
+/* LIGNES */
+.ligne {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 16px;
+}
+
+/* PAIR (label + input) */
+.pair {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.pair label {
+    font-size: 13px;
+    color: #1b3c73;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* INPUTS */
+input {
+    height: 36px;
+    border: 2px solid #5b7bd5;
+    border-radius: 8px;
+    padding: 0 10px;
+    font-size: 13px;
+    color: #1b3c73;
+    background: #fff;
+    outline: none;
+    transition: 0.2s;
+    font-family: Arial, sans-serif;
+}
+
+/* tailles spécifiques */
+.pair input {
+    width: 220px;
+}
+
+input.small {
+    width: 120px;
+}
+
+/* focus */
+input:focus {
+    border-color: #1b3c73;
+    box-shadow: 0 0 0 3px rgba(91, 123, 213, 0.15);
+}
+
+/* FIELD (textarea etc.) */
+.field {
+    margin-bottom: 16px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    color: #1b3c73;
+}
+
+.field input,
+.field textarea {
+    width: 100%;
+    border: 2px solid #5b7bd5;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 13px;
+    color: #1b3c73;
+    outline: none;
+    transition: 0.2s;
+}
+
+.field input {
+    height: 36px;
+}
+
+.field textarea {
+    height: 75px;
+    resize: vertical;
+}
+
+/* NAV */
+.nav-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid #d0dcf5;
+}
+
+.nav-footer button {
+    background-color: #1b3c73;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 22px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.nav-footer button:hover {
+    background-color: #5b7bd5;
+}
+
+.nav-footer1 {
+    display: flex;
+    justify-content: flex-end; /* pousse le bouton à droite */
+    align-items: center;
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid #d0dcf5;
+}
+
+.nav-footer1 button {
+    background-color: #1b3c73;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 22px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.nav-footer1 button:hover {
+    background-color: #5b7bd5;
+}
+
+
+.message-box {
+    display: none;
+
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    background: white;
+    border: 2px solid #5b7bd5;
+    border-radius: 12px;
+
+    padding: 25px;
+    width: 320px;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+
+    text-align: center;
+    z-index: 1000;
+}
+
+.message-box p {
+    color: #1b3c73;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.message-box button {
+    background: #1b3c73;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.message-box button:hover {
+    background: #5b7bd5;
+}
